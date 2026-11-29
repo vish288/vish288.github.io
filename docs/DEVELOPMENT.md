@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - Node.js >= 26
-- pnpm >= 12 (this repo pins `packageManager: pnpm@12.16.1`)
+- pnpm >= 12 (this repo pins `packageManager: pnpm@12.23.0`)
 
 Both are managed via [mise](https://mise.jdx.dev/) if you have it installed.
 
