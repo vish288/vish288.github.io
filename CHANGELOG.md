@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.15.2](https://github.com/vish288/vish288.github.io/compare/vish288-personal-website-v2.15.1...vish288-personal-website-v2.15.2) (2026-12-05)
+
+
+### Build System
+
+* **deps:** refresh minimatch, glob and cross-spawn to patched releases ([bf9d5c1](https://github.com/vish288/vish288.github.io/commit/bf9d5c1b61b98657738c09318326648ddcb1213b))
+* **deps:** refresh terser to 5.51.4 to clear GHSA-6jpm-p5cq-9q44 ([102bf0b](https://github.com/vish288/vish288.github.io/commit/102bf0b7f2f9d1a5507d7669c0cfcc163103c585))
+
 ## [2.15.1](https://github.com/vish288/vish288.github.io/compare/vish288-personal-website-v2.15.0...vish288-personal-website-v2.15.1) (2026-11-29)
 
 
