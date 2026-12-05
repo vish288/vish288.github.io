@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.15.3](https://github.com/vish288/vish288.github.io/compare/vish288-personal-website-v2.15.2...vish288-personal-website-v2.15.3) (2026-12-05)
+
+
+### Build System
+
+* **deps:** bump the npm-minor-patch group across 1 directory with 17 updates ([071ef0e](https://github.com/vish288/vish288.github.io/commit/071ef0edfbc87bc03389d281b5166b570ebf4930))
+
 ## [2.15.2](https://github.com/vish288/vish288.github.io/compare/vish288-personal-website-v2.15.1...vish288-personal-website-v2.15.2) (2026-12-05)
 
 
