@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.15.4](https://github.com/vish288/vish288.github.io/compare/vish288-personal-website-v2.15.3...vish288-personal-website-v2.15.4) (2026-12-12)
+
+
+### Build System
+
+* **deps:** bump actions/setup-node ([80ebdd5](https://github.com/vish288/vish288.github.io/commit/80ebdd55877a942eb84a66666abc628baedf7758))
+* **deps:** bump the npm-minor-patch group across 1 directory with 9 updates ([df9bfb5](https://github.com/vish288/vish288.github.io/commit/df9bfb587576772e8d313eecd2d57ab80e22ad77))
+
 ## [2.15.3](https://github.com/vish288/vish288.github.io/compare/vish288-personal-website-v2.15.2...vish288-personal-website-v2.15.3) (2026-12-05)
 
 
